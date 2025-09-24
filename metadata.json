@@ -1,0 +1,5 @@
+{
+  "name": "Asistente Clínico de Urgencias",
+  "description": "Una aplicación para analizar, estructurar y optimizar notas clínicas de urgencias utilizando IA, con un enfoque en el razonamiento diagnóstico y la medicina basada en evidencia para mejorar la toma de decisiones.",
+  "requestFramePermissions": []
+}
